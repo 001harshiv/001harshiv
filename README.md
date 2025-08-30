@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Hi, I'm Harsh Kumar  
 
-<!--
-**001harshiv/001harshiv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BTech CSE Student | Web Designer | Graphics Designer
 
-Here are some ideas to get you started:
+💻 **Tech Skills**  
+- Web Development: HTML, CSS, JavaScript  
+- Shopify Development: Liquid Templates  
+- Content Creation: Canva, Picsart, DaVinci Resolve
+- Photo & Video Editing  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Learning**  
+- Advanced JavaScript & React.js  
+- Data Structures & Algorithms  
